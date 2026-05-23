@@ -1,1 +1,2 @@
-print("divide", 3/4)
+print("divide", 10/6)
+
